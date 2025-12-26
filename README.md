@@ -1,3 +1,4 @@
+```
 --[[
 	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
 ]]
@@ -1033,6 +1034,6 @@ Library:OnUnload(function()
         if obj:IsA("Beam") and obj.Name == "BallPath" then obj:Destroy()
         elseif obj:IsA("Attachment") and obj.Name == "BallPathAttachment" then obj:Destroy() end
     end
-end)
+end)```
 
 
